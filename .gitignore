@@ -1,0 +1,13 @@
+# Credentials — never commit
+.env
+.env.save
+
+# Build artifacts
+__pycache__/
+*.pyc
+*.zip
+.venv/
+
+# Internal tooling
+.claude/
+yt-briefing-plan.md

@@ -1,0 +1,31 @@
+{
+  "channels": [
+    {
+      "id": "UCEHFikgnRuLd1HYKTLrae9Q",
+      "name": "A Life Engineered",
+      "active": true
+    },
+    {
+      "id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "name": "AI Engineer",
+      "active": true
+    },
+    {
+      "id": "UCPbwhExawYrn9xxI21TFfyw",
+      "name": "The Pragmatic Engineer",
+      "active": true
+    },
+    {
+      "id": "UCWrF0oN6unbXrWsTN7RctTw",
+      "name": "Sequoia Capital",
+      "active": true
+    },
+    {
+      "id": "UCzB7YGrrxDC_POenf86H3_Q",
+      "name": "Ryan Peterman",
+      "active": true
+    }
+  ],
+  "one_off_urls": [],
+  "last_run": "2026-05-11T17:34:13Z"
+}
